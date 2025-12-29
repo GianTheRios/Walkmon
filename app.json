@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "Walkmon",
+    "slug": "walkmon",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "walkmon",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1E56A0"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.walkmon.app",
+      "infoPlist": {
+        "NSMotionUsageDescription": "Walkmon needs access to motion data to track your steps and help you train your beasts!",
+        "NSHealthShareUsageDescription": "Walkmon uses your step data to help you level up your beasts through walking.",
+        "NSHealthUpdateUsageDescription": "Walkmon saves your walking progress to help track your beast training."
+      }
+    },
+    "android": {
+      "package": "com.walkmon.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#1E56A0"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "android.permission.ACTIVITY_RECOGNITION",
+        "android.permission.BODY_SENSORS"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-font",
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "Allow Walkmon to access your device motion to track steps."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    }
+  }
+}
